@@ -4,6 +4,12 @@
 
 无需 API Key，单个 Python 文件即可跑起来；支持流式输出、工具调用、上下文压缩和多路由轮换。
 
+> **English**: a self-hosted gateway that exposes the anonymous assistant on
+> `docs.grok.com` through four standard LLM protocols (OpenAI Chat Completions,
+> Anthropic Messages, OpenAI Responses, Gemini `v1beta`). It streams real SSE
+> frames, bridges function calling with a cursor2api-style text protocol, and
+> keeps requests inside the upstream's real payload limits.
+
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Protocols](https://img.shields.io/badge/protocols-OpenAI%20%7C%20Anthropic%20%7C%20Gemini-8A2BE2)](#协议支持)
