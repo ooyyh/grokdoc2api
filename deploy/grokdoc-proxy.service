@@ -1,0 +1,20 @@
+[Unit]
+Description=grokdoc2api - OpenAI/Anthropic/Gemini compatible proxy for docs.grok.com
+Documentation=https://github.com/ooyyh/grokdoc2api
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/grokdoc2api
+Environment=GROKDOC_PORT=2222
+# Environment=GROKDOC_PROXY=http://127.0.0.1:7897
+# Environment=GROKDOC_CONTEXT_BUDGET=12000
+ExecStart=/usr/bin/python3 /opt/grokdoc2api/grokdoc_proxy.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
